@@ -1,0 +1,11 @@
+{
+  "format": 4,
+  "name": "hytale-server-data-template",
+  "description": "Default Hytale server data for game-compose; swap in your own with data.sh use hytale",
+  "topics": [
+    "game-compose",
+    "game-server",
+    "server-data",
+    "template"
+  ]
+}
