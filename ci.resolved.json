@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "from": "528cbf8c8aaf7c24ca378a9bbc9270fbf4655b53ae2a9478b22f8db30f080788",
+  "jobs": {
+    "readme": {
+      "run": [
+        ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","intisy-compose/hytale-server-data-template","--output","README.md"]
+      ],
+      "writes": [
+        "README.md"
+      ],
+      "minutes": 10,
+      "tools": {
+        "node": "24.23.0"
+      }
+    }
+  }
+}
